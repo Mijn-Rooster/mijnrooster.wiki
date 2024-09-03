@@ -1,0 +1,21 @@
+# David
+| When? | How long?  | What? | 
+|--|--| -- |
+| 28-06-2024 | 0,5 | Brainstormen
+| 28-06-2024 | 0,5 | Gesprek met Gijssen
+| 02-07-2024 | 1 | PWS fase 1 geschreven
+| 28-08-2024 | 4 | Gewerkt aan PWS op school
+| 29-08-2024 | 1 | Mailtje gestuurd naar Zermelo voor een testomgeving en begin gemaakt aan requirements
+| 03-09-2024 | 1 | Aan requirements gewerkt en Wiki geschreven
+
+# Reinout
+| When? | How long?  | What? | 
+|--|--| -- |
+| 28-06-2024 | 0,5 | Brainstormen
+| 28-06-2024 | 0,5 | Gesprek met Gijssen
+
+# Jonathan
+| When? | How long?  | What? | 
+|--|--| -- |
+| 28-06-2024 | 0,5 | Brainstormen
+| 28-06-2024 | 0,5 | Gesprek met Gijssen
