@@ -6,7 +6,7 @@ Our application needs to be compatible with different devices. It shouldn't be l
 
 ## Programming Language
 ### Frontend
-For the frontend, we use HTML, CSS, and JavaScript (TypeScript), combined with Electron to create a cross-platform application with integration for the USB RFID reader (https://www.electronjs.org/docs/latest/tutorial/devices). Additionally, we are using Svelte as our framework. Why? Because there's no need to reinvent the wheel and its a relative simple framework to learn :)
+For the frontend, we use HTML, CSS, and JavaScript, combined with Electron to create a cross-platform application with integration for the USB RFID reader (https://www.electronjs.org/docs/latest/tutorial/devices). Additionally, we are using Svelte as our framework. Why? Because there's no need to reinvent the wheel and its a relative simple framework to learn. We use [electron-vite](https://electron-vite.org/guide/) for quick generation of the electron-svelte combination. 
 
 ## Backend
 Our backend is based on PHP. With this, we are building a REST API that allows the application to communicate and retrieve data from Zermelo via the Zermelo API.
@@ -31,7 +31,7 @@ Our goal is to ensure compatibility with any RFID USB reader. Further research w
 ## Additional Functional Requirements
 These are for later development, not part of the MVP:
 
-* A mechanism for automatic software updates.
+* A mechanism for automatic software updates (with the use of electron-updater).
 * An admin interface for managing devices, with the ability to link devices via a unique pairing code. This could be done through a dashboard accessible only to authorized administrators.
 * Users should be able to sign up for classes (such as KWT hours).
 * Users should have the ability to look up the schedule of a teacher or fellow student if needed.
