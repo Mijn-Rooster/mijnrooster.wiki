@@ -6,7 +6,7 @@ Our application needs to be compatible with different devices. It shouldn't be l
 
 ## Programming Language
 ### Frontend
-For the frontend, we use HTML, CSS, and JavaScript, combined with Electron to create a cross-platform application with integration for the USB RFID reader (https://www.electronjs.org/docs/latest/tutorial/devices). Additionally, we are using Svelte as our framework. Why? Because there's no need to reinvent the wheel and its a relative simple framework to learn. We use [electron-vite](https://electron-vite.org/guide/) for quick generation of the electron-svelte combination. 
+For the frontend, we use HTML, CSS, and JavaScript, combined with Electron to create a cross-platform application with integration for the USB RFID reader (https://www.electronjs.org/docs/latest/tutorial/devices). Additionally, we are using [Svelte](https://svelte.dev/doc) as our framework. Why? Because there's no need to reinvent the wheel and its a relative simple framework to learn. We use [electron-vite](https://electron-vite.org/guide/) for quick generation of the electron-svelte combination. 
 
 ## Backend
 Our backend is based on PHP. With this, we are building a REST API that allows the application to communicate and retrieve data from Zermelo via the Zermelo API.
