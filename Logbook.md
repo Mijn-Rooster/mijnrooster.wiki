@@ -7,6 +7,7 @@
 | 28-08-2024 | 4 | Gewerkt aan PWS op school
 | 29-08-2024 | 1 | Mailtje gestuurd naar Zermelo voor een testomgeving en begin gemaakt aan requirements
 | 03-09-2024 | 1 | Aan requirements gewerkt en Wiki geschreven
+| 04-09-2024 | 3 | Gewerkt aan repo opzet en design
 
 # Reinout
 | When? | How long?  | What? | 
