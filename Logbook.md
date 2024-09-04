@@ -13,9 +13,13 @@
 |--|--| -- |
 | 28-06-2024 | 0,5 | Brainstormen
 | 28-06-2024 | 0,5 | Gesprek met Gijssen
+| 02-07-2024 | 1 | PWS fase 1 geschreven > [PWS fase 1.docx](https://github.com/user-attachments/files/16853403/PWS.fase.1.docx)
+| 28-08-2024 | 4 | Gewerkt aan PWS op school
 
 # Jonathan
 | When? | How long?  | What? | 
 |--|--| -- |
 | 28-06-2024 | 0,5 | Brainstormen
 | 28-06-2024 | 0,5 | Gesprek met Gijssen
+| 02-07-2024 | 1 | PWS fase 1 geschreven > [PWS fase 1.docx](https://github.com/user-attachments/files/16853403/PWS.fase.1.docx)
+| 28-08-2024 | 4 | Gewerkt aan PWS op school
