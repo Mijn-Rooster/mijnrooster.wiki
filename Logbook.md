@@ -10,6 +10,7 @@
 | 04-09-2024 | 2 | Gewerkt aan repo opzet en design
 | 05-09-2024 | 2 | Backend structure gemaakt en README geupdate
 | 12-09-2024 | 2 | Uitleg geschreven, router toegevoegd
+| 12-09-2024 | 2,5 | Uitleg geschreven, flowbite CSS toegevoegd, gewerkt aan design met Reinout
 
 
 # Reinout
