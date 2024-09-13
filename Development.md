@@ -47,4 +47,10 @@ For developing we can use Github Codespace in combination with Github Education 
 
 ## How to setup?
 
+Go to the code section of the repository and click on Code.
+![image](https://github.com/user-attachments/assets/217ee639-72bd-41c4-b0e3-61e120286c3f)
+
+![image](https://github.com/user-attachments/assets/ac4091a8-b853-462b-87cd-edd97becff97)
+
+
 ## Connect with the desktop environment
