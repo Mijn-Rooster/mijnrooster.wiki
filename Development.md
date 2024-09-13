@@ -1,9 +1,7 @@
-How do we develop?
+# Projects and planning
 
-To be done...
-
-# Add new item to the planning
-Go to the [Projects](https://github.com/orgs/Mijn-Rooster/projects/1/views/8) page and add a new issue in the New Items tab.
+## Add new item to the project
+Go to the <a href="https://github.com/orgs/Mijn-Rooster/projects/1/views/8">Projects</a> page and add a new issue in the New Items tab.
 
 ![image](https://github.com/user-attachments/assets/7802a0f2-8587-44de-adf2-39d08c200d97)
 
@@ -29,14 +27,24 @@ On the right side you can assignee someone to the task. Also, under the tab Proj
 
 ![image](https://github.com/user-attachments/assets/7e4e3b84-352f-45c2-8fab-563680b65372)
 
-# Start developing!
-When you start with your issue/item you'll first create a new branch that is connected with your issue. We use branches so that we can't screw up our codebase while working together on the same project.
+## Working on your issue/ticket
 
-Go to the issue details and click on Create a branch on the right side of the window.
+We develop based on the issues that we have created in our project. These issues have images, requirements and a description of the work that we need to do. When your done with your previous issue, you can pick a new one and self-assign. When you start working on your issue/item, you'll first create a new branch that is connected with your issue. We use branches so that we can't screw up our codebase while working together on the same project.
+
+While working on an issue, you can add comments or ask for help via the issue details screen. When starting on a new ticket go to the projects tab and set the status to todo. For more information: see the previous chapter.
+
+To create a new branch to work in: go to the issue details and click on Create a branch on the right side of the window.
 
 ![image](https://github.com/user-attachments/assets/b7e59c60-6dbc-4c75-b022-ed596130097b)
 
 A new window will popup. Click on Create branch
 
 ![image](https://github.com/user-attachments/assets/e4615f91-d1ed-4bac-b6ef-deb6c5ac3c16)
+</details>
 
+# Codespace
+For developing we can use Github Codespace in combination with Github Education for free! Github Codespace is a free development environment in the cloud. The advantage of that is that you can work on your project at school and at home without the need of setup al of your stuff again.
+
+## How to setup?
+
+## Connect with the desktop environment
