@@ -38,4 +38,5 @@ To create a new branch to work in: go to the issue details and click on `Create 
 A new window will popup. Click on `Create branch`.
 
 ![image](https://github.com/user-attachments/assets/e4615f91-d1ed-4bac-b6ef-deb6c5ac3c16)
-</details>
+
+After creating the branch, you can open it in your codespace. Learn more: https://github.com/Mijn-Rooster/mijnrooster/wiki/Development:-work-with-Git#open-a-branch-in-vs-code
