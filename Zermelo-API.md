@@ -6,3 +6,5 @@ For testing and development purposes, we have requested a test portal for Zermel
 **Portal URL:** [partner-7206.zportal.nl](https://partner-7206.zportal.nl) \
 **Username:** _See your mail_ \
 **Password:** _See your mail_
+
+Use https://support.zermelo.nl/guides/applicatiebeheerder/koppelingen/overige-koppelingen-2/koppeling-met-overige-externe-partijen this to setup your API token and user.
