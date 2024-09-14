@@ -8,3 +8,6 @@ For testing and development purposes, we have requested a test portal for Zermel
 **Password:** _See your mail_
 
 Use https://support.zermelo.nl/guides/applicatiebeheerder/koppelingen/overige-koppelingen-2/koppeling-met-overige-externe-partijen this to setup your API token and user.
+
+Documentation about schedule: https://support.zermelo.nl/guides/developers-api/liveschedule#background \
+Documentation about users: https://support.zermelo.nl/guides/developers-api/users
