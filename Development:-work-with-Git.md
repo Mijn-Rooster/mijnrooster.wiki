@@ -4,12 +4,17 @@ If you are working on a issue, you'll work on your own branch. It's like your ow
 ![image](https://github.com/user-attachments/assets/3bb5fad6-9688-4d23-84a2-26fdc99cfb09)
 
 
-## Sync with 'main' branch
+## Keep up to date!
 When you’re developing, it’s crucial to stay up-to-date with the code pushed to the main branch. This ensures that your work is compatible with the latest changes and helps avoid merge conflicts later on.
 
 Make sure you are on your 'working' branch. Click on the Source Control icon in the Activity Bar on the side of VS Code. Click on the three dots (ellipsis) in the Source Control view and select `Fetch` to get the latest changes from the remote repository. After fetching, click on the same ellipsis and select `Pull` to update your local branch with the latest changes from the main branch. 
 
 ![image](https://github.com/user-attachments/assets/f5b4a460-32e4-4070-8101-70d9f06ca52f)
+
+### Sync with 'main' branch
+When someone else pushed code to 'main'. You 
+![image](https://github.com/user-attachments/assets/e2f1b157-ef20-48e3-b716-0e41b1f25c6b)
+
 
 
 ## Commit to your branch
