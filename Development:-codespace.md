@@ -48,14 +48,3 @@ In settings choose for `Schaalmodus` the option `Op afstand formaat wijzigen`.
 ![image](https://github.com/user-attachments/assets/75de4527-dfbf-4e6e-8e5f-3a9eded3812b)
 
 Congratulations! Your Codespace is fully functional now!
-
-
-# Run locally
-For developing with real hardware (for example the RFID-reader) you'll need a physical computer with USB connection. 
-Fortunately, Git makes this easy for us! 
-
-## Cloning the repository
-
-## Install dependencies
-
-## Run it on your computer
