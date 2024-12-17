@@ -47,5 +47,3 @@ Future work...
 ## Create a new component
 
 ## Navigate between pages
-
-## Svelte Stores
