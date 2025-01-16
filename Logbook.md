@@ -28,6 +28,7 @@
 | 16-10-2024 | 3 | Code in github implementeren
 | 04-11-2024 | 2 | Coderen
 | 05-11-2024 | 2 | Coderen
+| 16-01-2025 | 2 | Coderen
 
 # Jonathan
 | When? | How long?  | What? | 
