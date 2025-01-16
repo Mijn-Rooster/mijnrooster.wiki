@@ -20,6 +20,14 @@
 | 28-06-2024 | 0,5 | Gesprek met Gijssen
 | 02-07-2024 | 1 | PWS fase 1 geschreven > [PWS fase 1.docx](https://github.com/user-attachments/files/16853403/PWS.fase.1.docx)
 | 28-08-2024 | 4 | Gewerkt aan PWS op school
+| 12-09-2024 | 2 | aan flowbite CSS gewerkt, geholpen door David
+| 13-09-2024 | 3 | Design ontwerpen & GitHub snappen
+| 14-09-2024 | 3 | Coderen
+| 15-09-2024 | 2 | Coderen
+| 16-09-2024 | 3 | Coderen
+| 16-10-2024 | 3 | Code in github implementeren
+| 04-11-2024 | 2 | Coderen
+| 05-11-2024 | 2 | Coderen
 
 # Jonathan
 | When? | How long?  | What? | 
