@@ -30,6 +30,7 @@
 | 05-11-2024 | 2 | Coderen
 | 16-01-2025 | 2 | Coderen
 | 17-01-2025 | 1.5 | Coderen
+| 17-01-2025 | 2.5 | Coderen
 
 # Jonathan
 | When? | How long?  | What? | 
