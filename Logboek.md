@@ -1,5 +1,5 @@
 # David
-| When? | How long?  | What? | 
+| Wanneer? | Hoe lang?  | Wat? | 
 |--|--| -- |
 | 28-06-2024 | 0,5 | Brainstormen
 | 28-06-2024 | 0,5 | Gesprek met Gijssen
@@ -11,10 +11,22 @@
 | 05-09-2024 | 2 | Backend structure gemaakt en README geupdate
 | 12-09-2024 | 2 | Uitleg geschreven, router toegevoegd
 | 12-09-2024 | 2,5 | Uitleg geschreven, flowbite CSS toegevoegd, gewerkt aan design met Reinout
+| 14-09-2024 | 2 | Router opzet
+| 25-09-2024 | 1 | Project automation in Github
+| 02-10-2024 | 5 | Zermelo API basis en rooster verwerkt in backend
+| 04-10-2024 | 5 | Kan gebruikergegevens ophalen uit Zermelo API en opvragen via backend, deployment op leerlingsites voor test gemaakt
+| 05-10-2024 | 4 | Bezig geweest met Reinout aan de frontend en user endpoint aangepast en wat andere fixes
+| 06-11-2024 | 3 | Wijzigingen in API gemaakt en Swagger docs toegevoegd
+| 14-01-2025 | 5 | Implementeren van nieuw school endpoint in de API en verbeterde error handling
+| 05-02-2025 | 2 | Aan rooster weergave in de frontend gewerkt
+| 06-02-2025 | 3 | Idem, overleg met Reinout gehad
+
+
+
 
 
 # Reinout
-| When? | How long?  | What? | 
+| Wanneer? | Hoe lang?  | Wat? | 
 |--|--| -- |
 | 28-06-2024 | 0,5 | Brainstormen
 | 28-06-2024 | 0,5 | Gesprek met Gijssen
@@ -33,7 +45,7 @@
 | 17-01-2025 | 2.5 | Coderen
 
 # Jonathan
-| When? | How long?  | What? | 
+| Wanneer? | Hoe lang?  | Wat? | 
 |--|--| -- |
 | 28-06-2024 | 0,5 | Brainstormen
 | 28-06-2024 | 0,5 | Gesprek met Gijssen
