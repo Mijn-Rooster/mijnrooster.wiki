@@ -34,15 +34,17 @@
 | 28-08-2024 | 4 | Gewerkt aan PWS op school
 | 12-09-2024 | 2 | aan flowbite CSS gewerkt, geholpen door David
 | 13-09-2024 | 3 | Design ontwerpen & GitHub snappen
-| 14-09-2024 | 3 | Coderen
-| 15-09-2024 | 2 | Coderen
-| 16-09-2024 | 3 | Coderen
+| 14-09-2024 | 3 | Svelte verder leren en coderen aan de frontend
+| 15-09-2024 | 2 | Coderen 
+| 16-09-2024 | 3 | Coderen 
 | 16-10-2024 | 3 | Code in github implementeren
-| 04-11-2024 | 2 | Coderen
-| 05-11-2024 | 2 | Coderen
-| 16-01-2025 | 2 | Coderen
-| 17-01-2025 | 1.5 | Coderen
+| 04-11-2024 | 2 | Coderen 
+| 05-11-2024 | 2 | Coderen 
+| 16-01-2025 | 2 | Coderen 
+| 17-01-2025 | 1.5 | Coderen 
 | 17-01-2025 | 2.5 | Coderen
+| 06-02-2025 | 3 | overleg met David gehad en gecodeerd
+| 10-02-2025 | 3 | Werken aan het opslaan van inlog gegevens om deze te hergebruiken
 
 # Jonathan
 | Wanneer? | Hoe lang?  | Wat? | 
