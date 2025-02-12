@@ -20,6 +20,8 @@
 | 14-01-2025 | 5 | Implementeren van nieuw school endpoint in de API en verbeterde error handling
 | 05-02-2025 | 2 | Aan rooster weergave in de frontend gewerkt
 | 06-02-2025 | 3 | Idem, overleg met Reinout gehad
+| 10-02-2025 | 1 | Overleg gehad met Reinout en Jonathan
+| 12-02-2025 | 6 | Contact met Zermelo voor roosterwijzigingen in testdata, roosterwijzigingen worden nu weergegeven in de schedule items, geprobeert automatisch een release te builden bij een push en auto-update
 
 
 
