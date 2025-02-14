@@ -45,6 +45,8 @@
 | 17-01-2025 | 2.5 | Coderen
 | 06-02-2025 | 3 | overleg met David gehad en gecodeerd
 | 10-02-2025 | 3 | Werken aan het opslaan van inlog gegevens om deze te hergebruiken
+| 14-02-2025 | 5 | Samengewerkt met David om het inloggen helemaal werkend te krijgen.
+| 14-02-2025 | 3 | Non-functional weekoverzicht gecodeerd
 
 # Jonathan
 | Wanneer? | Hoe lang?  | Wat? | 
