@@ -23,10 +23,7 @@
 | 10-02-2025 | 1 | Overleg gehad met Reinout en Jonathan
 | 12-02-2025 | 6 | Contact met Zermelo voor roosterwijzigingen in testdata, roosterwijzigingen worden nu weergegeven in de schedule items, geprobeert automatisch een release te builden bij een push en auto-update
 | 13-02-2025 | 4 | Gewerkt aan connectie status, nieuwe release, kleine veranderingen en wat bugfixes
-
-
-
-
+| 14-02-2024 | 7 | Call met Reinout, geholpen met zijn functie, nog wat andere dingen gedaan
 
 # Reinout
 | Wanneer? | Hoe lang?  | Wat? | 
