@@ -48,6 +48,8 @@
 | 14-02-2025 | 5 | Samengewerkt met David om het inloggen helemaal werkend te krijgen.
 | 14-02-2025 | 3 | Non-functional weekoverzicht gecodeerd.
 | 15-02-2025 | 2 | Begonnen met functioneel maken van het weekoverzicht.
+| 15-02-2025 | 1 | Functioneel maken van het weekoverzicht.
+
 
 
 # Jonathan
