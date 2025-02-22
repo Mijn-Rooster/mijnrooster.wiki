@@ -25,6 +25,8 @@
 | 13-02-2025 | 4 | Gewerkt aan connectie status, nieuwe release, kleine veranderingen en wat bugfixes
 | 14-02-2025 | 5 | Call met Reinout, geholpen met zijn functie, nog wat andere dingen gedaan
 | 20-02-2025 | 4 | Instellingenmenu gemaakt, met RFID reader geklooit, wat bugs gefixt
+| 21-02-2025 | 6 | Automatisch uitloggen en automatisch opstarten wanneer computer is gestart
+| 22-02-2025 | 2 | Numpad bediening
 
 # Reinout
 | Wanneer? | Hoe lang?  | Wat? | 
