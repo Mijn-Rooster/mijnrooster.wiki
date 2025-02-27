@@ -53,6 +53,8 @@
 | 15-02-2025 | 2 | Begonnen met functioneel maken van het weekoverzicht.
 | 15-02-2025 | 2 | Functioneel maken van het weekoverzicht.
 | 24-02-2025 | 2 | Functioneel maken van het weekoverzicht.
+| 27-02-2025 | 3 | Het weekoverzicht helemaal functioneel gemaakt.
+
 
 
 
