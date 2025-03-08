@@ -27,6 +27,15 @@
 | 20-02-2025 | 4 | Instellingenmenu gemaakt, met RFID reader geklooit, wat bugs gefixt
 | 21-02-2025 | 6 | Automatisch uitloggen en automatisch opstarten wanneer computer is gestart
 | 22-02-2025 | 2 | Numpad bediening
+| 24-02-2025 | 3 | Weekviewpage van Reinout bekeken en aangepast, nog wat andere dingentjes
+| 28-02-2025 | 5 | Barcode scanner functie toegevoegd (wat kostbare tijd verspilt aan het eerst met WebHID proberen terwijl het simpeler kon...)
+| 01-03-2025 | 2 | Backend hufterproofen, automatische migratie van config.php wanneer er nieuwe functies aan zijn toegevoegd
+| 04-03-2025 | 1 | Wat kleine dingetjes
+| 05-03-2025 | 2 | Bugs die Reinout had gevonden opgelost en nog wat kleine detail dingetjes
+| 06-03-2025 | 1 | PWS gesprek met Gijssen
+| 06-03-2025 | 2 | Huidige les indicator, tijd lesuur indicator, instellingen menu veranderingen in layout gedaan
+| 07-03-2025 | 1 | Demonstratie filmpjes maken
+| 08-03-2025 | 2 | Aan verslag geschreven, Jonathan geholpen.......
 
 # Reinout
 | Wanneer? | Hoe lang?  | Wat? | 
